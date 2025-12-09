@@ -1,0 +1,142 @@
+
+/* variabili */
+:root{
+    --cy: rgb(223, 223, 0);
+    --p1: #1b1540;
+    --w: rgb(240, 240, 240);
+}
+
+/* hero section */
+.hero{
+    padding-top: 60px;
+    background-image: url(./media/bg-1.jpg);
+    background-position: center;
+    background-size:auto;
+    background-repeat: no-repeat;
+}
+.logo{
+    width: 100px;
+    margin-bottom: 30px;
+}
+
+.titolo-sec{
+    text-transform: uppercase;
+    font-size:small;
+    color: var(--w);
+}
+
+.titolo-prim{
+    color: var(--w);
+    font-weight: bold;
+}
+
+.titolo-ter{
+    color: var(--w);
+    font-size: medium;
+}
+
+.data{
+    color: var(--w);
+}
+
+.calendario{
+    color: var(--cy);
+}
+
+.custom-button{
+    display: flex;
+    background-color: transparent;
+    border: 2px solid var(--cy);
+    border-color: var(--cy);
+    color: var(--cy);
+    border-radius: 50px;
+    width: 300px;
+    height: 50px;
+    text-transform: uppercase;
+    text-decoration: none;
+    align-items: center;
+    justify-content: center;
+}
+
+.cabinato{
+    width: 430px;
+}
+
+/* sezione info corso*/
+.info{
+    background-color: var(--p1);
+    color: var(--w);
+}
+
+/* sezione iscrizione*/
+#iscrizione{
+    background-image: url(./media/bg-2.jpg);
+    background-position: center;
+    background-size:cover;
+    background-repeat: no-repeat;
+}
+
+.box-iscrizione{
+    background-color: var(--p1);
+    border-radius: 20px;
+    color: var(--w);
+    position: relative;
+    top: 70px;
+}
+
+.voci-form{
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid rgb(115, 0, 115);
+    color: gray;
+    margin-bottom: 20px;
+}
+
+.custom-button-2{
+    display: flex;
+    background-color: var(--cy);
+    border: 2px solid var(--cy);
+    border-color: var(--cy);
+    color: black;
+    border-radius: 50px;
+    height: 50px;
+    text-transform: uppercase;
+    text-decoration: none;
+    align-items: center;
+    justify-content: center;
+}
+
+.aulab{
+    background-color: #150926;
+    padding: 80px 0px;
+}
+
+.aulab h3{
+    color: var(--cy);
+}
+
+.logo-alt{
+    width: 400px;
+}
+
+/* sezione speaker */
+.speaker{
+    background-image: url(./media/bg-3.jpg);
+    background-position: center;
+    background-size: auto;
+    background-repeat: no-repeat;
+    color: var(--w);
+}
+
+.speaker h2{
+    color: var(--cy);
+}
+
+.foto{
+    width: 300px;
+}
+
+.footer{
+    background-color: rgb(46, 46, 46);
+    color: var(--w);
+}
